@@ -2,7 +2,7 @@
 
 [![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rachit%20Srivastava&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20%7C%20ML%20%7C%20Web&descAlignY=60&descSize=18&animation=fadeIn)](https://github.com/rachit540)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Open+source+enthusiast.;ML+%2B+Web+explorer.;Always+learning%2C+always+shipping.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Open+source+enthusiast.;ML+%2B+Web+explorer.;Always+learning%2C+always+shipping.)](https://github.com/DenverCoder1/readme-typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/rachit540?label=Followers&style=for-the-badge&color=A78BFA&labelColor=0D1117&logo=github)](https://github.com/rachit540)
 [![Profile Views](https://komarev.com/ghpvc/?username=rachit540&label=Profile+Views&color=A78BFA&style=for-the-badge)](https://github.com/rachit540)
@@ -15,7 +15,7 @@
 
  I build full-stack apps, poke around with machine learning,
 
-Most of what I build starts with a problem I actually ran into — MEDQR came from thinking about what happens when someone can't speak for themselves in an emergency.  That's the kind of stuff I like to build: small, specific, and actually useful.
+Most of what I build starts with a problem I actually ran into — MEDQR came from thinking about what happens when someone can't speak for themselves in an emergency. That's the kind of stuff I like to build: small, specific, and actually useful.
 
 Currently also picking up Japanese, because apparently I enjoy things that take forever to get good at.
 
@@ -57,21 +57,11 @@ An offline-first PWA for expenses and monthly budgets — 13 categories, a budge
 
 <div align="center">
 
-![Rachit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rachit540&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9)
+![Rachit's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rachit540&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rachit540&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rachit540&theme=tokyonight)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rachit540&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA)](https://github.com/rachit540)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![](https://github-profile-trophy.vercel.app/?username=rachit540&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10)](https://github.com/rachit540)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=rachit540&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA)](https://github.com/rachit540)
 
 </div>
 
@@ -89,7 +79,7 @@ An offline-first PWA for expenses and monthly budgets — 13 categories, a budge
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rachit540&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true)](https://github.com/rachit540)
+[![Contribution Chart](https://ghchart.rshah.org/A78BFA/rachit540)](https://github.com/rachit540)
 
 </div>
 
