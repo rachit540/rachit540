@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rachit%20Srivastava&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20%7C%20ML%20%7C%20Web&descAlignY=60&descSize=18&animation=fadeIn)](https://github.com/rachit540)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rachit%20Srivastava&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Open%20Source%20%7C%20Blockchain%20%7C%20Web3&descAlignY=60&descSize=18&animation=fadeIn)](https://github.com/rachit540)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Open+source+enthusiast.;ML+%2B+Web+explorer.;Always+learning%2C+always+shipping.)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Open+source+enthusiast.;Blockchain+%2B+Web3+explorer.;Always+learning%2C+always+shipping.)](https://github.com/DenverCoder1/readme-typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/rachit540?label=Followers&style=for-the-badge&color=A78BFA&labelColor=0D1117&logo=github)](https://github.com/rachit540)
 [![Profile Views](https://komarev.com/ghpvc/?username=rachit540&label=Profile+Views&color=A78BFA&style=for-the-badge)](https://github.com/rachit540)
@@ -13,7 +13,7 @@
 
 ## 👋 Hey, I'm Rachit
 
- I build full-stack apps, poke around with machine learning,
+ I build full-stack apps, and these days most of my time goes into blockchain and Web3,
 
 Most of what I build starts with a problem I actually ran into — MEDQR came from thinking about what happens when someone can't speak for themselves in an emergency. That's the kind of stuff I like to build: small, specific, and actually useful.
 
