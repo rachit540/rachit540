@@ -26,14 +26,15 @@ Currently also picking up Japanese, because apparently I enjoy things that take 
 **[MEDQR](https://github.com/rachit540/MEDQR)**
 Generates QR codes that link to a patient's emergency medical profile — blood type, allergies, medications, emergency contacts. The idea: one scan and first responders have what they need. Built with React 19 + Vite + Tailwind on the frontend, Node/Express + LowDB on the backend.
 
-**[Color Detection ML](https://github.com/rachit540/Color-Detection-ML-project)**
-Real-time color tracking using Python + OpenCV and a webcam. Spent way too long fighting Windows camera backend issues before switching to DirectShow with auto-scan detection — now it actually works. Small project, but I learned more debugging it than building it.
-
 **[AKTU PYQ Hub](https://aktu-pyq-hub.vercel.app)** — *live*
 A revision platform for AKTU first-year B.Tech students: previous-year questions sorted subject-wise, unit-wise and year-wise, with exam-ready solutions, important-topic mapping, notes, bookmarks and a study planner. Built it because hunting PYQs across random WhatsApp groups was painful. React 19 + Vite + Supabase (Auth, Postgres, Storage, RLS), Fuse.js search and an admin CMS for content. Free for students.
 
 **[Finance Tracker](https://github.com/rachit540/finance-tracker)**
 An offline-first PWA for expenses and monthly budgets — 13 categories, a budget progress ring with over-spend alerts, dark mode and JSON backup/restore. No backend, no sign-up: everything stays in the browser's localStorage. Vanilla JavaScript with a cache-first service worker and a Web App Manifest, so it installs like a native app.
+
+### Earlier builds
+
+- **[Color Detection ML](https://github.com/rachit540/Color-Detection-ML-project)** — real-time color tracking with Python + OpenCV and a webcam. Small project, but I learned more debugging the Windows camera backend than building it.
 
 ---
 
