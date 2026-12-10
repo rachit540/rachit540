@@ -70,6 +70,7 @@ An offline-first PWA for expenses and monthly budgets — 13 categories, a budge
 
 ## 🌱 Currently learning
 
+- **Blockchain & Web3** — building a chain from scratch in JavaScript: hashing, blocks, validation, mining. Next stop, smart contracts
 - **Cybersecurity** — working through TryHackMe, trying to understand how things break before I build more things that could break
 - **Java** — DSA grind, data structures, the whole standard curriculum
 - **Japanese** — N5 territory, slowly
